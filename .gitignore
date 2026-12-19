@@ -1,0 +1,35 @@
+# Python and build output
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+*.exe
+*.zip
+*.pdb
+*.log
+
+# Local settings, game resources and private match data
+.env
+.env.*
+.vscode/
+.idea/
+game/
+decks/
+deck/
+replay/
+runs/
+*.ydk
+*.yrp
+*.yrpX
+*.ypk
+*.cdb
+*.conf
+*.jsonl
+summary.json
+*.html
+*.pem
+*.key
+Thumbs.db
+.DS_Store
